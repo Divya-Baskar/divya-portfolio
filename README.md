@@ -11,7 +11,7 @@ I specialize in building practical Machine Learning models and Full-Stack Java a
    - A RAG-based tool to summarize documents using Gemini API.
 
 📊 **Academic Highlights**
-- **Diploma (CSE):** 8.61 CGPA (Distinction)
-- **B.E. (ISE):** 6.44 CGPA (Eligible for Mass Recruiters)
+- **Diploma (CSE):** 8.61 CGPA 
+- **B.E. (ISE):** 6.44 CGPA 
 
 📫 **Connect with me:** [LinkedIn Link]
